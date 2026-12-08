@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- ==========================================
+         META TAGI I OPTYMALIZACJA SEO
+         ========================================== -->
+    <title>Skąd przyjedzie pociąg? Recenzja Radaru GPS 360° | Zmienili Peron</title>
+    <meta name="description" content="Koniec ze zgadywaniem na peronie. Prześwietlamy genialną funkcję platformy Zmienili Peron, która używa kompasu i GPS, by wskazać kierunek wjazdu pociągu.">
+    <meta name="keywords" content="zmienili peron, skąd przyjedzie, radar GPS 360, kompas w telefonie, orientacja na peronie, aplikacja dla podróżnych, PKP, perony, śledzenie pociągów">
+    <meta name="author" content="TechBlog Of Apps">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#10b981">
+
+    <!-- Ustawiony wymóg URL Kanonicznego -->
+    <link rel="canonical" href="https://techblogofapps.github.io/zmieniliperon/skadprzyjedzie.html" />
+
+    <!-- Open Graph (Social Media) -->
+    <meta property="og:locale" content="pl_PL">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Innowacja na peronach: Radar GPS od Zmienili Peron">
+    <meta property="og:description" content="Recenzujemy drugą z dwunastu funkcji aplikacji Zmienili Peron. Dowiedz się, po której stronie peronu zaparkuje Twój pociąg, korzystając z wbudowanego w telefon kompasu.">
+    <meta property="og:url" content="https://techblogofapps.github.io/zmieniliperon/skadprzyjedzie.html">
+    <meta property="og:site_name" content="TechBlog Of Apps - Recenzje Oprogramowania">
+
+    <!-- JSON-LD (Dane Strukturalne dla wyszukiwarek) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://techblogofapps.github.io/zmieniliperon/skadprzyjedzie.html"
+      },
+      "headline": "Skąd przyjedzie pociąg? Recenzja Radaru GPS 360° | Zmienili Peron",
+      "description": "Autorska recenzja funkcji ułatwiającej orientację na peronie za pomocą kompasu z telefonu oraz systemu Zmienili Peron.",
+      "author": {
+        "@type": "Organization",
+        "name": "TechBlog Of Apps"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechBlog Of Apps",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://techblogofapps.github.io/logo.png"
+        }
+      },
+      "datePublished": "2026-12-08T22:25:00+00:00",
+      "dateModified": "2026-12-08T22:25:00+00:00"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czy obrót na peronie wpływa na wskazania radaru w Zmienili Peron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Aplikacja stale śledzi Twój kompas. Gdy odwrócisz się o 180 stopni, kierunek wjazdu przeliczy się automatycznie, zmieniając np. lewą stronę na prawą."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy narzędzie działa, gdy pociąg stoi jeszcze na stacji startowej?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oczywiście. System Zmienili Peron oblicza wektor wjazdu na podstawie trasy, więc nawet przed odjazdem ze stacji początkowej aplikacja wskaże prawidłowy kierunek wjazdu na Twój peron."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- ==========================================
+         ZAawansowany CSS (Zmienne, RWD, Animacje)
+         ========================================== -->
+    <style>
+        :root {
+            /* Główna Paleta (Tryb Jasny) */
+            --color-primary: #10b981;
+            --color-primary-dark: #059669;
+            --color-primary-light: #d1fae5;
+            --color-accent: #f59e0b; /* Pomarańczowy dla CTA */
+            --color-accent-hover: #d97706;
+            --color-bg-base: #f8fafc;
+            --color-bg-surface: #ffffff;
+            --color-bg-alt: #f1f5f9;
+            --color-text-main: #0f172a;
+            --color-text-muted: #64748b;
+            --color-border: #e2e8f0;
+            --color-error: #ef4444;
+            --color-info: #3b82f6;
+
+            /* Ustawienia Układu */
+            --width-container: 1200px;
+            --width-sidebar: 320px;
+            --height-navbar: 80px;
+
+            /* Typografia */
+            --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+            --font-secondary: 'Merriweather', serif;
+            
+            /* Efekty */
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --radius-md: 0.5rem;
+            --radius-lg: 1rem;
+            --radius-full: 9999px;
+            --transition-speed: 0.3s;
+        }
+
+        /* Paleta - Tryb Ciemny */
+        [data-theme="dark"] {
+            --color-primary: #10b981;
+            --color-primary-dark: #34d399;
+            --color-primary-light: #064e3b;
+            --color-accent: #fbbf24;
+            --color-bg-base: #0f172a;
+            --color-bg-surface: #1e293b;
+            --color-bg-alt: #334155;
+            --color-text-main: #f8fafc;
+            --color-text-muted: #94a3b8;
+            --color-border: #475569;
+        }
+
+        /* RESET CSS */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            background-color: var(--color-bg-base);
+            color: var(--color-text-main);
+            line-height: 1.6;
+            transition: background-color var(--transition-speed), color var(--transition-speed);
+            overflow-x: hidden;
+        }
+
+        a {
+            color: var(--color-info);
+            text-decoration: none;
+            transition: color var(--transition-speed);
+        }
+
+        a:hover {
+            color: var(--color-primary-dark);
+            text-decoration: underline;
+        }
+
+        ul, ol { list-style: none; }
+        img, svg { max-width: 100%; display: block; }
+        button, input { font-family: inherit; }
+        
+        button {
+            cursor: pointer;
+            border: none;
+            background: transparent;
+        }
+
+        /* POMOCNICZE KLASY (Utility) */
+        .container {
+            width: 100%;
+            max-width: var(--width-container);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .flex { display: flex; }
+        .items-center { align-items: center; }
+        .justify-between { justify-content: space-between; }
+        .justify-center { justify-content: center; }
+        .text-center { text-align: center; }
+        
+        /* TYPOGRAFIA (Artykuł) */
+        h1, h2, h3, h4, h5 {
+            color: var(--color-text-main);
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
+        h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); margin-top: 3rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-border); }
+        h3 { font-size: 1.25rem; margin-top: 2rem; color: var(--color-primary); }
+        
+        p {
+            font-size: 1.125rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* PRZYCISKI */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: var(--radius-full);
+            transition: all var(--transition-speed);
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.4);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-2px);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .btn-accent {
+            background-color: var(--color-accent);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4);
+        }
+
+        .btn-accent:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* NAWIGACJA GŁÓWNA */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--height-navbar);
+            background-color: rgba(var(--color-bg-surface), 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--color-border);
+            z-index: 1000;
+        }
+
+        .nav-inner {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .nav-brand:hover { text-decoration: none; }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        @media (min-width: 992px) {
+            .nav-links { display: flex; }
+        }
+
+        .nav-links a {
+            color: var(--color-text-main);
+            font-weight: 600;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: var(--color-primary);
+            transition: width var(--transition-speed);
+        }
+
+        .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+        /* Przełączniki (Motyw i Mobile) */
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .theme-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--color-bg-alt);
+            border: 1px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-main);
+            transition: var(--transition-speed);
+        }
+
+        .theme-btn:hover {
+            background-color: var(--color-primary-light);
+            color: var(--color-primary-dark);
+            border-color: var(--color-primary);
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            width: 30px;
+            height: 20px;
+            position: relative;
+        }
+        
+        .mobile-menu-btn span {
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: var(--color-text-main);
+            transition: var(--transition-speed);
+        }
+
+        .mobile-menu-btn span:nth-child(1) { top: 0; }
+        .mobile-menu-btn span:nth-child(2) { top: 9px; }
+        .mobile-menu-btn span:nth-child(3) { top: 18px; }
+
+        .mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg); top: 9px; }
+        .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg); top: 9px; }
+
+        @media (min-width: 992px) {
+            .mobile-menu-btn { display: none; }
+        }
+
+        /* Menu Mobilne Overlay */
+        .mobile-overlay {
+            position: fixed;
+            top: var(--height-navbar);
+            left: -100%;
+            width: 100%;
+            height: calc(100vh - var(--height-navbar));
+            background-color: var(--color-bg-surface);
+            z-index: 990;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            transition: left 0.3s ease-in-out;
+            overflow-y: auto;
+        }
+
+        .mobile-overlay.active { left: 0; }
+        
+        .mobile-overlay a {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 1rem;
+        }
+
+        /* LAYOUT ARTYKUŁU */
+        .layout-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            padding-top: calc(var(--height-navbar) + 3rem);
+            padding-bottom: 4rem;
+        }
+
+        @media (min-width: 1024px) {
+            .layout-grid {
+                grid-template-columns: 1fr var(--width-sidebar);
+            }
+        }
+
+        /* ARTICLE CONTENT */
+        .article-header {
+            margin-bottom: 2rem;
+        }
+
+        .badge-category {
+            display: inline-block;
+            background-color: var(--color-primary-light);
+            color: var(--color-primary-dark);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-full);
+            font-size: 0.875rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* BLOKI INFORMACYJNE W ARTYKULE */
+        .info-box {
+            background-color: var(--color-bg-surface);
+            border: 1px solid var(--color-border);
+            border-left: 4px solid var(--color-primary);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            margin: 2rem 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .info-box ul {
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .info-box li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: var(--color-text-main);
+        }
+
+        .info-box li::before {
+            content: '✓';
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            background-color: var(--color-primary-light);
+            color: var(--color-primary-dark);
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 0.875rem;
+            flex-shrink: 0;
+        }
+
+        /* WIDŻET RADARU (Symulacja Opisanej Funkcji) */
+        .interactive-widget {
+            background-color: var(--color-bg-surface);
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .widget-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-text-main);
+        }
+
+        .widget-subtitle {
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .radar-display {
+            position: relative;
+            width: 280px;
+            height: 280px;
+            margin: 0 auto 2rem;
+            border-radius: 50%;
+            background: var(--color-bg-alt);
+            border: 4px solid var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Siatka Radaru */
+        .radar-display::before, .radar-display::after {
+            content: '';
+            position: absolute;
+            background: var(--color-border);
+        }
+        .radar-display::before { width: 100%; height: 1px; top: 50%; }
+        .radar-display::after { height: 100%; width: 1px; left: 50%; }
+
+        .radar-center {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background-color: var(--color-text-main);
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        /* Stożek Wzroku Pasażera */
+        .radar-vision {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 280px;
+            height: 280px;
+            background: conic-gradient(from 330deg at 50% 50%, rgba(16, 185, 129, 0) 0deg, rgba(16, 185, 129, 0.3) 30deg, rgba(16, 185, 129, 0) 60deg);
+            transform-origin: 0 0;
+            transform: translate(-50%, -50%) rotate(0deg);
+            z-index: 5;
+            transition: transform 0.2s ease-out;
+        }
+
+        /* Kafelki Peronowe (Opisane na stronie) */
+        .platform-edges {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .edge-tile {
+            background-color: var(--color-bg-alt);
+            border: 2px solid var(--color-border);
+            padding: 1.5rem 0.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 800;
+            color: var(--color-text-muted);
+            transition: all var(--transition-speed);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .edge-tile span {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+            opacity: 0.8;
+        }
+
+        .edge-you {
+            background-color: var(--color-bg-surface);
+            border-color: var(--color-primary);
+            color: var(--color-text-main);
+        }
+
+        .edge-active {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: #fff;
+            transform: scale(1.05);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Wynik tekstowy */
+        .result-panel {
+            background-color: var(--color-bg-alt);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            border: 2px dashed var(--color-primary);
+        }
+
+        .res-direction {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--color-text-main);
+        }
+
+        .res-side {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--color-primary);
+        }
+
+        /* Panel Kontrolny (GPS i Suwak) */
+        .widget-controls {
+            margin-top: 2rem;
+            text-align: left;
+            border-top: 1px solid var(--color-border);
+            padding-top: 1.5rem;
+        }
+
+        .slider-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .slider-group label {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--color-text-main);
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 8px;
+            background: var(--color-border);
+            border-radius: 4px;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 24px;
+            height: 24px;
+            background: var(--color-primary);
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* KROKI (Instrukcja) */
+        .steps-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .steps-container { grid-template-columns: 1fr 1fr; }
+        }
+
+        .step-item {
+            background: var(--color-bg-surface);
+            border: 1px solid var(--color-border);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            position: relative;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            width: 40px;
+            height: 40px;
+            background: var(--color-primary);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            font-weight: 900;
+            border-radius: 50%;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .step-item h4 {
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+            color: var(--color-text-main);
+        }
+
+        .step-item p { margin-bottom: 0; font-size: 0.95rem; }
+
+        /* FAQ ACCORDION */
+        .faq-wrapper {
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-card {
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            background: var(--color-bg-surface);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background var(--transition-speed);
+        }
+
+        .faq-question:hover { background-color: var(--color-bg-alt); }
+        .faq-icon { transition: transform var(--transition-speed); color: var(--color-primary); }
+        .faq-card.active .faq-icon { transform: rotate(180deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-speed) ease-out;
+            background-color: var(--color-bg-base);
+        }
+
+        .faq-answer p { padding: 0 1.5rem 1.5rem; margin: 0; font-size: 1rem; }
+
+        /* SIDEBAR (Boczny) */
+        .sidebar {
+            position: sticky;
+            top: calc(var(--height-navbar) + 3rem);
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .sidebar-box {
+            background-color: var(--color-bg-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sidebar-title {
+            font-size: 1.125rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--color-bg-alt);
+            padding-bottom: 0.5rem;
+        }
+
+        .sidebar-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .sidebar-links a {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            border-radius: var(--radius-md);
+            color: var(--color-text-muted);
+            font-weight: 500;
+        }
+
+        .sidebar-links a:hover {
+            background-color: var(--color-bg-alt);
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        /* STOPKA */
+        .footer {
+            background-color: var(--color-bg-surface);
+            border-top: 1px solid var(--color-border);
+            padding: 4rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h5 { font-size: 1.15rem; margin-bottom: 1.5rem; }
+        .footer-col ul { display: flex; flex-direction: column; gap: 0.75rem; }
+        .footer-col a { color: var(--color-text-muted); }
+        .footer-col a:hover { color: var(--color-primary); text-decoration: none; }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* ANIMACJE (Scroll) */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         NAWIGACJA
+         ========================================== -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="https://techblogofapps.github.io/zmieniliperon/" class="nav-brand">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="3" width="16" height="18" rx="2" ry="2"></rect>
+                    <path d="M8 7h8"></path><path d="M8 11h8"></path><path d="M8 15h5"></path><circle cx="9" cy="15" r="1"></circle>
+                </svg>
+                TechBlog
+            </a>
+            
+            <nav class="nav-links">
+                <a href="https://techblogofapps.github.io/zmieniliperon/">Zmienili Peron - Ocena</a>
+                <a href="https://techblogofapps.github.io/zmieniliperon/funkcje.html">Baza Funkcji</a>
+                <a href="https://techblogofapps.github.io/zmieniliperon/wyszukiwarkapolanczen.html">Wyszukiwarka PKP</a>
+                <a href="#radar" class="active">Radar GPS (Skąd przyjedzie)</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="theme-btn" id="theme-toggle" aria-label="Zmień motyw">
+                    <svg id="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Otwórz menu mobilne">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay Menu Mobilnego -->
+    <div class="mobile-overlay" id="mobile-menu">
+        <a href="https://techblogofapps.github.io/zmieniliperon/">Powrót do recenzji głównej</a>
+        <a href="https://techblogofapps.github.io/zmieniliperon/funkcje.html">O Serwisie (Wszystkie funkcje)</a>
+        <a href="https://techblogofapps.github.io/zmieniliperon/wyszukiwarkapolanczen.html">Narzędzie wyszukiwania</a>
+        <a href="#radar">Podgląd z kompasu</a>
+        <a href="https://zmieniliperon.com/o-serwisie" target="_blank" rel="noopener">Odwiedź oryginał</a>
+    </div>
+
+    <!-- ==========================================
+         GŁÓWNY KONTENER ARTYKUŁU
+         ========================================== -->
+    <main class="container layout-grid">
+        
+        <article>
+            <header class="article-header fade-in">
+                <span class="badge-category">Analiza Funkcjonalności: Funkcja #2 z 12</span>
+                <h1>Zmienili Peron: Orientacja w przestrzeni z Radarem GPS 360°</h1>
+                
+                <div class="article-meta">
+                    <span>Opublikowano: 8 Grudnia 2026</span>
+                    <span>Moduł: Skąd przyjedzie</span>
+                </div>
+            </header>
+
+            <section class="fade-in">
+                <p>Każdy z nas doświadczył tego specyficznego niepokoju. Stoisz na peronie wielkiego dworca w chłodny poranek. Patrzysz na tablice – pociąg jest opóźniony. Po chwili pojawia się komunikat o wjeździe. Ale w głowie pasażera natychmiast rodzą się wątpliwości: <strong>„Z której strony właściwie nadjedzie mój pociąg — z lewej czy z prawej, z przodu czy zza moich pleców?”</strong> oraz <strong>„Przy której krawędzi peronu powinienem stanąć?”</strong>.</p>
+                
+                <p>Ekosystem platformy <a href="https://zmieniliperon.com/" target="_blank" rel="noopener">Zmienili Peron</a> podchodzi do tego problemu w sposób iście inżynieryjny, oferując dedykowaną podstronę, która serwuje gotowe, natychmiastowe odpowiedzi bazujące na sensorach Twojego smartfona.</p>
+            </section>
+
+            <section class="fade-in">
+                <h2>Jak dokładnie działa narzędzie "Skąd przyjedzie"?</h2>
+                <p>Główna siła tego rozwiązania leży w integracji danych przestrzennych. Narzędzie nie bazuje wyłącznie na suchych rozkładach jazdy. Odczytuje pozycję GPS pasażera, a następnie, korzystając z magnetometru (kompasu) wbudowanego w telefon, sprawdza, w jakim dokładnie kierunku (azymut od 0° do 359°) patrzysz w danej sekundzie.</p>
+                
+                <div class="info-box">
+                    <h4 style="margin-bottom: 0;">Co zyskujesz dzięki tej technologii?</h4>
+                    <ul>
+                        <li>Jednoznaczne określenie kierunku wjazdu pociągu (np. Z PRZODU → DO TYŁU, Z LEWEJ → W PRAWO).</li>
+                        <li>Wskazanie konkretnej krawędzi peronu, przy której zatrzymają się wagony (Lewa / Prawa względem Twojej sylwetki).</li>
+                        <li>Centralny radar 360° z interaktywnym stożkiem Twojego wzroku i osią toru.</li>
+                        <li>Interaktywną mapę peronu obrazującą wektor nadjeżdżającego składu.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ========================================================
+                 INTERAKTYWNA MANKIETA WIDŻETU Z ZMIENILI PERON
+                 ======================================================== -->
+            <section class="interactive-widget fade-in" id="radar">
+                <h3 class="widget-title">Symulator: Radar GPS 360°</h3>
+                <p class="widget-subtitle">Zmień kierunek swojego wzroku (obróć się na peronie), by zobaczyć, jak aplikacja Zmienili Peron przelicza dane.</p>
+                
+                <!-- Baner informacyjny -->
+                <div class="result-panel">
+                    <div class="res-direction" id="sim-dir">Pociąg nadjedzie: Z PRZODU DO TYŁU</div>
+                    <div class="res-side" id="sim-side">PO TWOJEJ LEWEJ STRONIE</div>
+                </div>
+
+                <!-- Kafelki wskazujące stronę krawędzi -->
+                <div class="platform-edges">
+                    <div class="edge-tile" id="sim-edge-left">
+                        <span>Lewa strona</span>
+                        TOR 1
+                    </div>
+                    <div class="edge-tile edge-you">
+                        <span>Twój wzrok</span>
+                        TY
+                    </div>
+                    <div class="edge-tile" id="sim-edge-right">
+                        <span>Prawa strona</span>
+                        TOR 2
+                    </div>
+                </div>
+
+                <!-- Wizualizacja Radaru -->
+                <div class="radar-display">
+                    <div class="radar-center"></div>
+                    <div class="radar-vision" id="sim-cone"></div>
+                </div>
+
+                <!-- Panel Kontrolny (Udający funkcje telefonu) -->
+                <div class="widget-controls">
+                    <div class="text-center" style="margin-bottom: 1.5rem;">
+                        <button class="btn btn-accent" id="sim-btn-gps">
+                            Włącz GPS i Kompas w telefonie
+                        </button>
+                    </div>
+
+                    <div class="slider-group">
+                        <label for="sim-slider">Symulacja obrotu (kompas 0°–359°): <span id="sim-val" style="color: var(--color-primary);">0°</span></label>
+                        <input type="range" id="sim-slider" min="0" max="359" value="0">
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+                        * W rzeczywistej aplikacji ten suwak dostępny jest dla urządzeń bez sprzętowego kompasu, by móc ręcznie określić swój kierunek patrzenia.
+                    </p>
+                </div>
+            </section>
+
+            <section class="fade-in">
+                <h2>Jak korzystać z funkcji w praktyce (Krok po kroku)</h2>
+                <p>Twórca aplikacji, Yaroslav Ostapenko, zadbał o to, aby proces kalibracji był dla pasażera maksymalnie bezstresowy, szczególnie w sytuacjach, gdy do odjazdu pociągu zostały pojedyncze minuty.</p>
+
+                <div class="steps-container">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h4>Wybierz swój pociąg</h4>
+                        <p>Kliknij przycisk „Skąd przyjedzie” przy interesującym Cię połączeniu w głównej <a href="https://techblogofapps.github.io/zmieniliperon/wyszukiwarkapolanczen.html">wyszukiwarce Zmienili Peron</a>.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h4>Uruchom sensory</h4>
+                        <p>Kliknij pomarańczowy przycisk aktywujący GPS. Zezwól przeglądarce na dostęp do lokalizacji, aby system mógł pobrać współrzędne peronu.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h4>Zweryfikuj parametry</h4>
+                        <p>System sam wyciągnie z rozkładu planowy numer peronu i toru. Jeżeli dyspozytor go zmienił, możesz ręcznie przepiąć tor jednym kliknięciem.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <h4>Odczytaj wynik na radarze</h4>
+                        <p>Po ułamku sekundy aplikacja wyświetli baner oraz podświetli odpowiedni kafelek strony, co pozwoli Ci ustawić się dokładnie naprzeciw drzwi wagonu.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="fade-in">
+                <h2>Pytania pasażerów (FAQ)</h2>
+                <div class="faq-wrapper">
+                    
+                    <div class="faq-card">
+                        <button class="faq-question">
+                            Co się stanie, gdy obrócę się na peronie o 180 stopni?
+                            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Kompas błyskawicznie wykryje zmianę kierunku Twojego wzroku i automatycznie zaktualizuje kierunek nadjeżdżania pociągu. Lewa strona zamieni się z prawą względem Twojej nowej pozycji.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-card">
+                        <button class="faq-question">
+                            Czy funkcja działa dla pociągów, które jeszcze nie wyruszyły ze stacji początkowej?
+                            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Tak. Nawet jeśli pociąg oczekuje jeszcze na rozpoczęcie biegu, system wyznacza wektor toru wjazdowego od strony poprzedniej stacji na trasie i poprawnie pokazuje kierunek wjazdu oraz stronę peronu.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-card">
+                        <button class="faq-question">
+                            Co zrobić, jeśli w moim telefonie nie działa kompas?
+                            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>W platformie zintegrowano ręczny suwak orientacji (0°–359°). Dodatkowo na interaktywnej mapie możesz kliknąć miejsce, w którym się znajdujesz, używając szybkich przycisków orientacyjnych w zastępstwie hardware'u.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </article>
+
+        <!-- ======================================================================
+             SIDEBAR (Nawigacja Boczna)
+             ====================================================================== -->
+        <aside class="sidebar fade-in">
+            <div class="sidebar-box">
+                <h4 class="sidebar-title">Eksploruj Platformę</h4>
+                <div class="sidebar-links">
+                    <a href="https://techblogofapps.github.io/zmieniliperon/">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        Dlaczego to najlepsza aplikacja dla podróżnych?
+                    </a>
+                    <a href="https://techblogofapps.github.io/zmieniliperon/wyszukiwarkapolanczen.html">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        Jak działa moduł wyszukiwania?
+                    </a>
+                    <a href="https://techblogofapps.github.io/zmieniliperon/funkcje.html">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                        Przegląd wszystkich 12 funkcji (w tym Alerty Push)
+                    </a>
+                </div>
+            </div>
+
+            <div class="sidebar-box">
+                <h4 class="sidebar-title">Sprawdź oryginał</h4>
+                <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 1rem;">Odwiedź stronę domową twórców projektu, by uruchomić radar na żywo.</p>
+                <div class="sidebar-links">
+                    <a href="https://zmieniliperon.com/" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        Strona Główna Zmienili Peron
+                    </a>
+                    <a href="https://zmieniliperon.com/rozklad-na-stacji" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        Rozkłady Tablicowe Live
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- ======================================================================
+         STOPKA
+         ====================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>O Publikacji</h5>
+                    <p>TechBlog Of Apps dostarcza wnikliwe analizy i makiety demonstrujące sposób działania oprogramowania ułatwiającego życie pasażerom w Polsce. Artykuł jest niezależną recenzją bazującą na specyfikacji platformy Zmienili Peron.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h5>Skróty i Poradniki</h5>
+                    <ul>
+                        <li><a href="https://techblogofapps.github.io/zmieniliperon/">Zmienili Peron - Wstęp</a></li>
+                        <li><a href="https://techblogofapps.github.io/zmieniliperon/wyszukiwarkapolanczen.html">Wyszukiwarka Połączeń Kolejowych</a></li>
+                        <li><a href="https://techblogofapps.github.io/zmieniliperon/funkcje.html">Powiadomienia i Mapy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Zasoby dla Pasażera (Zewnętrzne)</h5>
+                    <ul>
+                        <li><a href="https://zmieniliperon.com/zestawienie-pociagow" target="_blank" rel="noopener">Sprawdź układ wagonów IC</a></li>
+                        <li><a href="https://zmieniliperon.com/opoznienia" target="_blank" rel="noopener">Statystyki Opóźnień Pociągów</a></li>
+                        <li><a href="https://zmieniliperon.com/zagubiony-bagaz" target="_blank" rel="noopener">Gdzie zgłosić zagubiony bagaż?</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechBlog Of Apps. Treść stanowi unikalną interpretację i recenzję funkcji systemu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================================
+         SKRYPTY JAVASCRIPT (Logika widżetu, motywu, nawigacji)
+         ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // --- 1. OBSŁUGA MOTYWU ---
+            const themeBtn = document.getElementById('theme-toggle');
+            const themeIcon = document.getElementById('theme-icon');
+            
+            const iconSun = `<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>`;
+            const iconMoon = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>`;
+
+            function setTheme(theme) {
+                if(theme === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                    themeIcon.innerHTML = iconSun;
+                } else {
+                    document.documentElement.removeAttribute('data-theme');
+                    themeIcon.innerHTML = iconMoon;
+                }
+            }
+
+            const currentTheme = localStorage.getItem('theme');
+            if(currentTheme) {
+                setTheme(currentTheme);
+            } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+
+            themeBtn.addEventListener('click', () => {
+                const isDark = document.documentElement.hasAttribute('data-theme');
+                const newTheme = isDark ? 'light' : 'dark';
+                setTheme(newTheme);
+                localStorage.setItem('theme', newTheme);
+            });
+
+            // --- 2. OBSŁUGA MENU MOBILNEGO ---
+            const mobileBtn = document.getElementById('mobile-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileBtn.addEventListener('click', () => {
+                mobileBtn.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileBtn.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+
+            // --- 3. OBSŁUGA FAQ ---
+            document.querySelectorAll('.faq-question').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const card = btn.parentElement;
+                    const answer = card.querySelector('.faq-answer');
+                    const isActive = card.classList.contains('active');
+
+                    document.querySelectorAll('.faq-card').forEach(other => {
+                        other.classList.remove('active');
+                        other.querySelector('.faq-answer').style.maxHeight = null;
+                    });
+
+                    if(!isActive) {
+                        card.classList.add('active');
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                    }
+                });
+            });
+
+            // --- 4. ANIMACJE SCROLLOWANIA ---
+            const revealElements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+
+            revealElements.forEach(el => observer.observe(el));
+
+            // --- 5. LOGIKA SYMULATORA RADARU 360 (Odtworzenie działania funkcji) ---
+            const simSlider = document.getElementById('sim-slider');
+            const simValDisplay = document.getElementById('sim-val');
+            const simCone = document.getElementById('sim-cone');
+            const simDir = document.getElementById('sim-dir');
+            const simSide = document.getElementById('sim-side');
+            
+            const edgeLeft = document.getElementById('sim-edge-left');
+            const edgeRight = document.getElementById('sim-edge-right');
+            const btnSimGps = document.getElementById('sim-btn-gps');
+
+            // Założenie dla dema: Wektor nadjeżdżającego pociągu = 0 stopni (nadjeżdża idealnie z Północy mapy).
+            // Tor znajduje się po stronie, która wymaga przypisania do lewej/prawej przy obrocie.
+            
+            function processRadarData(angle) {
+                // Kąt to azymut patrzenia użytkownika (0 to patrzy na północ)
+                const compassValue = parseInt(angle, 10);
+                
+                // Uaktualnienie UI slidera
+                simSlider.value = compassValue;
+                simValDisplay.textContent = compassValue + "°";
+                
+                // Obrót stożka (wizualizacja z punktu widzenia radaru centralnego)
+                simCone.style.transform = `translate(-50%, -50%) rotate(${compassValue}deg)`;
+
+                // Zmienne wynikowe
+                let dirResult = "";
+                let sideResult = "";
+                let activeEdge = null;
+
+                // Logika przeliczeń kątów wg zasady względnej (zakładając pociąg zawsze na 0°)
+                // 315° - 45° -> Patrzysz na Północ -> Pociąg z Przodu
+                if (compassValue >= 315 || compassValue < 45) {
+                    dirResult = "Z PRZODU → DO TYŁU";
+                    sideResult = "PO TWOJEJ LEWEJ STRONIE"; // Zakładamy tor po lewej
+                    activeEdge = edgeLeft;
+                } 
+                // 45° - 135° -> Patrzysz na Wschód -> Pociąg nadjeżdża z twojej lewej strony
+                else if (compassValue >= 45 && compassValue < 135) {
+                    dirResult = "Z LEWEJ → W PRAWO";
+                    sideResult = "BEZPOŚREDNIO PRZED TOBĄ (TOR 1)";
+                    activeEdge = edgeLeft;
+                }
+                // 135° - 225° -> Patrzysz na Południe -> Pociąg z Tyłu
+                else if (compassValue >= 135 && compassValue < 225) {
+                    dirResult = "Z TYŁU → DO PRZODU";
+                    sideResult = "PO TWOJEJ PRAWEJ STRONIE (Odwróciłeś się!)";
+                    activeEdge = edgeRight;
+                }
+                // 225° - 315° -> Patrzysz na Zachód -> Pociąg nadjeżdża z twojej prawej strony
+                else if (compassValue >= 225 && compassValue < 315) {
+                    dirResult = "Z PRAWEJ → W LEWO";
+                    sideResult = "ZA TWOIMI PLECAMI";
+                    activeEdge = edgeRight;
+                }
+
+                // Aktualizacja tekstów w banerze
+                simDir.textContent = `Pociąg nadjedzie: ${dirResult}`;
+                simSide.textContent = sideResult;
+
+                // Podświetlenie odpowiedniego kafelka (Lewa strona / Prawa strona)
+                edgeLeft.classList.remove('edge-active');
+                edgeRight.classList.remove('edge-active');
+                
+                if(activeEdge) {
+                    activeEdge.classList.add('edge-active');
+                }
+            }
+
+            // Inicjalizacja przy 0 stopniach
+            processRadarData(0);
+
+            // Obsługa przesuwania suwaka
+            simSlider.addEventListener('input', (e) => {
+                processRadarData(e.target.value);
+            });
+
+            // Akcja przycisku "Włącz GPS" (Symulacja namierzania)
+            btnSimGps.addEventListener('click', () => {
+                const originalText = btnSimGps.innerHTML;
+                btnSimGps.innerHTML = `Łączenie z sensorami telefonu...`;
+                
+                // Opóźnienie 1s symulujące kalibrację
+                setTimeout(() => {
+                    btnSimGps.innerHTML = originalText;
+                    // Generujemy losowy kąt patrzenia, jakby pasażer obrócił się na peronie
+                    const randomAngle = Math.floor(Math.random() * 360);
+                    processRadarData(randomAngle);
+                }, 1000);
+            });
+
+            // Klasa SEO Loggera
+            class ReviewLogger {
+                constructor() {
+                    console.log("[Seo-Engine] Wczytano unikalną treść recenzji dla URL: https://techblogofapps.github.io/zmieniliperon/skadprzyjedzie.html");
+                    console.log("[Seo-Engine] Analiza funkcji: Skąd przyjedzie. Uruchomiono symulator Radar GPS 360.");
+                }
+            }
+            new ReviewLogger();
+            
+        });
+    </script>
+</body>
+</html>
