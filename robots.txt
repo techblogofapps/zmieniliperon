@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Blokada potencjalnych ścieżek technicznych (jeśli używasz jakichś skryptów wewnętrznych na GitHub Pages)
+Disallow: /*?*
+Disallow: /*.json$
+
+# Wskazanie lokalizacji mapy witryny dla robotów
+Sitemap: https://techblogofapps.github.io/sitemap.xml
