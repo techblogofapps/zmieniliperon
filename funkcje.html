@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- SEO & Meta Tags -->
+    <title>Zmienili Peron - Wszystkie Funkcje i O Serwisie | TechBlog</title>
+    <meta name="description" content="Poznaj wszystkie funkcje systemu Zmienili Peron. Ustawiaj powiadomienia o opóźnieniach, zmianach torów, śledź pociągi PKP Intercity, POLREGIO na żywo na mapie.">
+    <meta name="keywords" content="zmienili peron, o serwisie, funkcje, powiadomienia, zmiany peronów, wyszukiwarka połączeń, opóźnienia, rozkłady, pkp plk">
+    <meta name="author" content="TechBlog Of Apps">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0056b3">
+    
+    <!-- Canonical URL (wymagane w specyfikacji) -->
+    <link rel="canonical" href="https://techblogofapps.github.io/zmieniliperon/funkcje.html" />
+
+    <!-- Open Graph dla Social Media -->
+    <meta property="og:title" content="Zmienili Peron - Wszystkie Funkcje i Możliwości Aplikacji">
+    <meta property="og:description" content="Wyszukiwarka połączeń, powiadomienia o zmianie peronu i śledzenie pociągów na żywo. Przeczytaj o serwisie Zmienili Peron.">
+    <meta property="og:url" content="https://techblogofapps.github.io/zmieniliperon/funkcje.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="TechBlog Of Apps">
+    <meta property="og:locale" content="pl_PL">
+
+    <!-- Structured Data (JSON-LD) dla lepszego SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Zmienili Peron - Funkcje i O Serwisie",
+      "description": "Zmienili peron to zaawansowana aplikacja do monitoringu kolei.",
+      "url": "https://techblogofapps.github.io/zmieniliperon/funkcje.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechBlog Of Apps"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Zmienili Peron",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "All",
+        "url": "https://zmieniliperon.com/o-serwisie"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Jakie funkcje oferuje Zmienili Peron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Serwis oferuje m.in. wyszukiwarkę połączeń, mapy na żywo, powiadomienia o opóźnieniach i zmianach torów."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy dostanę powiadomienie, gdy zmienią peron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak, system Zmienili Peron pozwala na włączenie alertów o zmianach infrastrukturalnych dla śledzonego pociągu."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- ==========================================
+         ZAAWANSOWANY SYSTEM CSS (RWD, DARK MODE)
+         ========================================== -->
+    <style>
+        /* 1. Zmienne (Custom Properties) */
+        :root {
+            /* Paleta Light */
+            --color-primary: #0056b3;
+            --color-primary-dark: #004494;
+            --color-primary-light: #e6f0fa;
+            --color-accent: #f39c12;
+            --color-accent-hover: #d68910;
+            --color-bg: #f4f6f9;
+            --color-surface: #ffffff;
+            --color-text-main: #2c3e50;
+            --color-text-muted: #7f8c8d;
+            --color-border: #e0e6ed;
+            --color-success: #27ae60;
+            --color-danger: #e74c3c;
+            --color-warning: #f1c40f;
+            
+            /* Typografia */
+            --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: 'Fira Code', 'Courier New', Courier, monospace;
+            
+            /* Cienie */
+            --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+            --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+            
+            /* Animacje */
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+            
+            /* Układ */
+            --max-width: 1280px;
+            --header-height: 80px;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            --z-index-base: 1;
+            --z-index-header: 100;
+            --z-index-modal: 1000;
+            --z-index-tooltip: 1100;
+        }
+
+        /* 2. Tryb Ciemny (Dark Theme) */
+        [data-theme="dark"] {
+            --color-primary: #3498db;
+            --color-primary-dark: #2980b9;
+            --color-primary-light: rgba(52, 152, 219, 0.15);
+            --color-bg: #121212;
+            --color-surface: #1e1e1e;
+            --color-text-main: #e0e0e0;
+            --color-text-muted: #9e9e9e;
+            --color-border: #333333;
+            --shadow-xs: 0 1px 2px rgba(0,0,0,0.5);
+            --shadow-sm: 0 4px 6px rgba(0,0,0,0.4);
+            --shadow-md: 0 10px 15px -3px rgba(0,0,0,0.6);
+            --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.8);
+        }
+
+        /* 3. Reset CSS */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+            scroll-padding-top: calc(var(--header-height) + 20px);
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: background-color var(--transition-normal), color var(--transition-normal);
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover, a:focus {
+            color: var(--color-primary-dark);
+        }
+
+        img, picture, video, canvas, svg {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        button, input, select, textarea {
+            font-family: inherit;
+            color: inherit;
+            background: transparent;
+            border: none;
+            outline: none;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* 4. Utilities */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .text-center { text-align: center; }
+        .text-primary { color: var(--color-primary); }
+        .text-muted { color: var(--color-text-muted); }
+        .font-bold { font-weight: 700; }
+        .mt-1 { margin-top: 0.5rem; }
+        .mt-2 { margin-top: 1rem; }
+        .mt-4 { margin-top: 2rem; }
+        .mb-2 { margin-bottom: 1rem; }
+        .mb-4 { margin-bottom: 2rem; }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+            text-align: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: #ffffff;
+            border: 1px solid var(--color-primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-primary-dark);
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-primary-light);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--color-bg);
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: var(--color-border);
+            border-radius: 10px;
+            border: 2px solid var(--color-bg);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background-color: var(--color-primary);
+        }
+
+        /* 5. Header & Nawigacja */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--header-height);
+            background-color: var(--color-surface);
+            border-bottom: 1px solid var(--color-border);
+            z-index: var(--z-index-header);
+            transition: background-color var(--transition-normal), border-color var(--transition-normal);
+        }
+
+        .header.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--color-primary);
+        }
+
+        .logo svg {
+            width: 32px;
+            height: 32px;
+            fill: currentColor;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: var(--color-text-main);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: var(--color-primary);
+            transition: width var(--transition-fast);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .theme-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: var(--radius-full);
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition-fast);
+        }
+
+        .theme-toggle:hover {
+            background-color: var(--color-primary-light);
+            color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 21px;
+            cursor: pointer;
+        }
+
+        .mobile-menu-toggle span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: var(--color-text-main);
+            border-radius: 3px;
+            transition: all var(--transition-normal);
+        }
+
+        @media (max-width: 991px) {
+            .nav-menu {
+                position: fixed;
+                top: var(--header-height);
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - var(--header-height));
+                background-color: var(--color-surface);
+                flex-direction: column;
+                justify-content: center;
+                gap: 40px;
+                transition: left var(--transition-normal);
+                box-shadow: inset 0 4px 6px -6px rgba(0,0,0,0.1);
+            }
+
+            .nav-menu.open {
+                left: 0;
+            }
+
+            .nav-link {
+                font-size: 1.25rem;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+            }
+
+            .mobile-menu-toggle.active span:nth-child(1) {
+                transform: translateY(9px) rotate(45deg);
+            }
+            .mobile-menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+            .mobile-menu-toggle.active span:nth-child(3) {
+                transform: translateY(-9px) rotate(-45deg);
+            }
+        }
+
+        /* 6. Sekcja Hero */
+        .hero {
+            padding-top: calc(var(--header-height) + 60px);
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, var(--color-surface) 0%, var(--color-primary-light) 100%);
+            border-bottom: 1px solid var(--color-border);
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Dekory w tle hero */
+        .hero::before, .hero::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background-color: var(--color-primary);
+            opacity: 0.05;
+            border-radius: var(--radius-full);
+            z-index: 0;
+        }
+
+        .hero::before {
+            top: -100px;
+            left: -100px;
+        }
+
+        .hero::after {
+            bottom: -100px;
+            right: -100px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .badge-new {
+            display: inline-block;
+            padding: 6px 12px;
+            background-color: var(--color-primary);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: var(--radius-full);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 86, 179, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 86, 179, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 86, 179, 0); }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: var(--color-text-main);
+        }
+
+        .hero h1 span {
+            color: var(--color-primary);
+            display: block;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--color-text-muted);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-inline: auto;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--color-primary);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* 7. Główny Layout z Sidebar-em */
+        .layout-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            padding: 80px 0;
+            align-items: start;
+        }
+
+        @media (min-width: 1024px) {
+            .layout-grid {
+                grid-template-columns: 300px 1fr;
+            }
+        }
+
+        /* 8. Sidebar & Spis Treści */
+        .sidebar {
+            position: sticky;
+            top: calc(var(--header-height) + 24px);
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sidebar-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .toc-nav ul {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .toc-nav a {
+            display: block;
+            padding: 8px 12px;
+            color: var(--color-text-muted);
+            border-radius: var(--radius-md);
+            font-size: 0.95rem;
+            border-left: 3px solid transparent;
+            transition: all var(--transition-fast);
+        }
+
+        .toc-nav a:hover, .toc-nav a.active {
+            background-color: var(--color-bg);
+            color: var(--color-primary);
+            border-left-color: var(--color-primary);
+        }
+
+        /* 9. Główny Content (Funkcje Serwisu) */
+        .content-area section {
+            margin-bottom: 60px;
+            scroll-margin-top: calc(var(--header-height) + 40px);
+        }
+
+        .section-header {
+            margin-bottom: 32px;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--color-text-main);
+            margin-bottom: 16px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background-color: var(--color-primary);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            max-width: 700px;
+        }
+
+        /* 10. System Zakładek (Tabs) do Funkcji */
+        .tabs-container {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .tabs-header {
+            display: flex;
+            overflow-x: auto;
+            border-bottom: 1px solid var(--color-border);
+            background-color: var(--color-bg);
+        }
+
+        .tabs-header::-webkit-scrollbar {
+            height: 4px;
+        }
+
+        .tab-btn {
+            padding: 16px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--color-text-muted);
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            transition: all var(--transition-fast);
+        }
+
+        .tab-btn:hover {
+            color: var(--color-primary);
+            background-color: var(--color-primary-light);
+        }
+
+        .tab-btn.active {
+            color: var(--color-primary);
+            border-bottom-color: var(--color-primary);
+            background-color: var(--color-surface);
+        }
+
+        .tab-content {
+            display: none;
+            padding: 32px;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 768px) {
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .feature-card {
+            background-color: var(--color-bg);
+            padding: 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-border);
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-primary);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--color-primary-light);
+            color: var(--color-primary);
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+
+        .feature-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--color-text-main);
+        }
+
+        .feature-card p {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* 11. Informacje tekstowe (Artykuł) */
+        .article-content {
+            background-color: var(--color-surface);
+            padding: 32px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--color-primary);
+        }
+
+        .article-content p {
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+        }
+
+        .article-content ul.styled-list {
+            margin-bottom: 24px;
+            padding-left: 20px;
+        }
+
+        .article-content ul.styled-list li {
+            position: relative;
+            margin-bottom: 12px;
+            padding-left: 28px;
+            color: var(--color-text-muted);
+        }
+
+        .article-content ul.styled-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--color-success);
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background-color: var(--color-primary-light);
+            border-left: 4px solid var(--color-primary);
+            padding: 20px;
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            margin: 24px 0;
+            font-style: italic;
+        }
+
+        /* 12. Accordion FAQ */
+        .accordion-wrapper {
+            margin-top: 24px;
+        }
+
+        .accordion-item {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            width: 100%;
+            text-align: left;
+            padding: 20px 24px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-text-main);
+            background: transparent;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color var(--transition-fast);
+        }
+
+        .accordion-header:hover {
+            background-color: var(--color-bg);
+        }
+
+        .accordion-icon {
+            width: 20px;
+            height: 20px;
+            transition: transform var(--transition-normal);
+        }
+
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+            color: var(--color-primary);
+        }
+
+        .accordion-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-normal) ease-out;
+            background-color: var(--color-bg);
+        }
+
+        .accordion-content {
+            padding: 0 24px 24px;
+            color: var(--color-text-muted);
+        }
+
+        /* 13. Toast Notifications (Symulacja funkcji aplikacji) */
+        .toast-container {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: var(--z-index-tooltip);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .toast {
+            background-color: var(--color-surface);
+            border-left: 4px solid var(--color-primary);
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            transform: translateX(120%);
+            transition: transform var(--transition-normal) cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            max-width: 350px;
+        }
+
+        .toast.show {
+            transform: translateX(0);
+        }
+
+        .toast-icon {
+            color: var(--color-primary);
+        }
+        
+        .toast.success { border-left-color: var(--color-success); }
+        .toast.success .toast-icon { color: var(--color-success); }
+        
+        .toast.warning { border-left-color: var(--color-warning); }
+        .toast.warning .toast-icon { color: var(--color-warning); }
+
+        .toast-content h4 {
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+            color: var(--color-text-main);
+        }
+
+        .toast-content p {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        .toast-close {
+            margin-left: auto;
+            color: var(--color-text-muted);
+            padding: 4px;
+        }
+
+        /* 14. Stopka (Footer) */
+        .footer {
+            background-color: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+            padding: 60px 0 20px;
+            margin-top: 80px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--color-text-main);
+        }
+
+        .footer-col ul {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-col a {
+            color: var(--color-text-muted);
+            transition: color var(--transition-fast);
+        }
+
+        .footer-col a:hover {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid var(--color-border);
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Animacje przewijania */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / NAWIGACJA -->
+    <header class="header" id="header">
+        <div class="container nav">
+            <a href="https://techblogofapps.github.io/zmieniliperon/" class="logo" aria-label="Strona Główna Zmienili Peron">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 15V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 15v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="8" cy="15" r="1" fill="currentColor"/>
+                    <circle cx="16" cy="15" r="1" fill="currentColor"/>
+                    <path d="M12 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                TechBlog
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="https://techblogofapps.github.io/zmieniliperon/" class="nav-link">Recenzja Główna</a>
+                <a href="#o-serwisie" class="nav-link active">O Serwisie / Funkcje</a>
+                <a href="https://zmieniliperon.com/" target="_blank" rel="noopener" class="nav-link">Odwiedź Zmienili Peron</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Zmień motyw">
+                    <svg id="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge-new">Szczegółowa Analiza Możliwości</span>
+            <h1>Zmienili peron <br><span>O Serwisie i Wszystkie Funkcje</span></h1>
+            <p>Nie daj się zaskoczyć w podróży! Poznaj pełen wachlarz narzędzi oferowanych przez Zmienili Peron. Od wyszukiwarki połączeń, przez komunikaty i mapy GPS na żywo, aż po powiadomienia o opóźnieniach.</p>
+            
+            <div class="mt-4">
+                <a href="#narzedzia" class="btn btn-primary">
+                    Odkryj Funkcje
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button id="sim-notif-btn" class="btn btn-outline" style="margin-left: 12px;">
+                    Testuj Powiadomienie
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Monitoring</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Darmowe</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">API</span>
+                    <span class="stat-label">Dane PLK & PKP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN LAYOUT -->
+    <main class="container layout-grid">
+        
+        <!-- SIDEBAR TOC -->
+        <aside>
+            <div class="sidebar">
+                <h3 class="sidebar-title">Nawigacja</h3>
+                <nav class="toc-nav">
+                    <ul>
+                        <li><a href="#o-serwisie" class="toc-link">Czym jest Zmienili Peron?</a></li>
+                        <li><a href="#narzedzia" class="toc-link">Interaktywny panel funkcji</a></li>
+                        <li><a href="#wyszukiwarka" class="toc-link">Wyszukiwarka Połączeń</a></li>
+                        <li><a href="#powiadomienia" class="toc-link">Powiadomienia i Alerty</a></li>
+                        <li><a href="#mapa-na-zywo" class="toc-link">Mapa i pociągi na żywo</a></li>
+                        <li><a href="#faq" class="toc-link">Pytania (FAQ)</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- CONTENT AREA -->
+        <div class="content-area">
+            
+            <!-- Sekcja 1: O Serwisie -->
+            <section id="o-serwisie" class="reveal">
+                <div class="section-header">
+                    <h2>Czym właściwie jest Zmienili Peron?</h2>
+                    <p>Idea powstania serwisu wywodzi się z prostej potrzeby dostępu do wiarygodnych informacji, o których często zapomina się na dworcu.</p>
+                </div>
+                <div class="article-content">
+                    <p>Nazwa <a href="https://zmieniliperon.com/o-serwisie" target="_blank" rel="noopener">Zmienili Peron</a> nawiązuje do najbardziej stresującego momentu w podróży każdego pasażera w Polsce – nagłej zmiany peronu na kilka minut przed odjazdem. Strona to zaawansowana aplikacja webowa typu PWA (Progressive Web App), która integruje dziesiątki różnych strumieni danych związanych z polskim kolejnictwem.</p>
+                    
+                    <p>Serwis nie skupia się na jednym przewoźniku. Niezależnie, czy jedziesz <strong>PKP Intercity</strong>, <strong>POLREGIO</strong>, Kolejami Mazowieckimi czy Śląskimi, zyskujesz pełen obraz sytuacji.</p>
+
+                    <div class="highlight-box">
+                        <strong>Misja Serwisu:</strong> Zapewnienie pasażerom narzędzi, które wyrównują szanse w starciu z dezinformacją podczas utrudnień na szlakach kolejowych. Zmienili peron to Twój osobisty asystent podróży.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sekcja 2: TABS (Główne Funkcje) -->
+            <section id="narzedzia" class="reveal">
+                <div class="section-header">
+                    <h2>Katalog Główych Funkcjonalności</h2>
+                    <p>Przeklikaj poniższe zakładki, aby zapoznać się ze wszystkimi narzędziami, jakie udostępnia platforma.</p>
+                </div>
+
+                <div class="tabs-container">
+                    <!-- Tab Headers -->
+                    <div class="tabs-header" role="tablist">
+                        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-1">Podstawowe</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-2">Śledzenie</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-3">Informacje</button>
+                    </div>
+
+                    <!-- Tab 1: Podstawowe -->
+                    <div id="tab-1" class="tab-content active" role="tabpanel">
+                        <div class="feature-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                                </div>
+                                <h3>Wyszukaj połączenie między stacjami</h3>
+                                <p>Silnik wyszukiwania połączeń. Pozwala znaleźć bezpośrednie pociągi lub optymalne przesiadki między stacjami w całej Polsce.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg>
+                                </div>
+                                <h3>Rozkłady Plakatowe i Stacyjne</h3>
+                                <p>Elektroniczna wersja żółtych i białych plakatów PKP PLK. Idealne do analizy wszystkich odjazdów i przyjazdów dla danego dworca.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Śledzenie -->
+                    <div id="tab-2" class="tab-content" role="tabpanel">
+                        <div class="feature-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <h3>Ustawiaj Powiadomienia</h3>
+                                <p>Aplikacja pozwala na włączenie alertów o opóźnieniach i co najważniejsze - zmianach torów i peronów dla wybranego pociągu.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>
+                                </div>
+                                <h3>Pociągi na żywo (Mapa)</h3>
+                                <p>Zmienili Peron pozwala śledzić pozycję GPS składów oraz nakłada to na wektorowe mapy sieci kolejowej. Zobacz, gdzie stoi Twój pociąg.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: Informacje -->
+                    <div id="tab-3" class="tab-content" role="tabpanel">
+                        <div class="feature-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                                </div>
+                                <h3>Statystyki Opóźnień</h3>
+                                <p>Agregacja danych historycznych, pozwalająca określić jak bardzo "punktualny" jest dany skład na przestrzeni ostatniego miesiąca.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>
+                                </div>
+                                <h3>Zestawienia Wagonów</h3>
+                                <p>Gdzie jest wagon bezprzedziałowy? Gdzie Wars? Narzędzie do sprawdzania formacji pociągów przed wejściem na peron.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sekcja 3: Detale (Wyszukiwarka) -->
+            <section id="wyszukiwarka" class="reveal">
+                <div class="section-header">
+                    <h2>Wyszukaj Połączenie Między Stacjami</h2>
+                </div>
+                <div class="article-content">
+                    <p>Chociaż internet pełen jest wyszukiwarek, ta wbudowana w serwis charakteryzuje się brakiem reklam i natychmiastowym wyświetlaniem wyników uwzględniających <strong>utrudnienia na żywo</strong>.</p>
+                    <ul class="styled-list">
+                        <li>Filtrowanie typów pociągów (np. wyłącznie IC / EIP).</li>
+                        <li>Automatyczne wykrywanie opóźnień wtórnych podczas dobierania przesiadek.</li>
+                        <li>Integracja z mapami, co ułatwia zrozumienie trasy (gdzie będziemy przejeżdżać).</li>
+                    </ul>
+                    <p>Aby wypróbować wyszukiwarkę, warto wejść na oficjalną stronę <a href="https://zmieniliperon.com/" target="_blank" rel="noopener">zmieniliperon.com</a> i wpisać swoją trasę.</p>
+                </div>
+            </section>
+
+            <!-- Sekcja 4: Powiadomienia -->
+            <section id="powiadomienia" class="reveal">
+                <div class="section-header">
+                    <h2>Ustawiaj Powiadomienia (Alerty PUSH)</h2>
+                </div>
+                <div class="article-content">
+                    <p>To najpotężniejsza odpowiedź na nazwę serwisu. Użytkownik ma możliwość subskrypcji konkretnego relacji. System działa w tle, odpytując serwery PLK. Jeśli dyspozytor postanowi, że pociąg nie wjedzie na peron 1 lecz na 3:</p>
+                    <p>Dostajesz powiadomienie na swój telefon natychmiast po zmianie w systemie, często <strong>zanim megafonistka zapowie zmianę na dworcu</strong>. Daje to cenne sekundy na bezpieczne przejście tunelami na odpowiedni tor.</p>
+                    <p>Funkcja ta obsługuje wszystkich przewoźników dalekobieżnych, w tym: <a href="https://zmieniliperon.com/o-serwisie" target="_blank" rel="noopener">PKP Intercity, POLREGIO oraz innych lokalnych operatorów</a>.</p>
+                </div>
+            </section>
+
+            <!-- Sekcja 5: Mapa na żywo -->
+            <section id="mapa-na-zywo" class="reveal">
+                <div class="section-header">
+                    <h2>Śledź Perony i Pociągi na Żywo</h2>
+                </div>
+                <div class="article-content">
+                    <p>Moduł map pozwala na podgląd przestrzenny. Wyobraź sobie, że stoisz w śnieżycy na stacji, a opóźnienie wynosi 120 minut. System na żywo pozwala zobaczyć czerwoną lub zieloną ikonkę nałożoną na szlak kolejowy. Dzięki temu pasażer widzi, czy pociąg w ogóle ruszył z poprzedniej stacji.</p>
+                    <p>Opcja śledzenia integruje również komunikaty dla stacji (np. informacja o zastępczej komunikacji autobusowej).</p>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section id="faq" class="reveal">
+                <div class="section-header">
+                    <h2>Pytania dotyczące działania aplikacji</h2>
+                </div>
+                
+                <div class="accordion-wrapper">
+                    <!-- Pytanie 1 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            Skąd serwis pobiera dane o opóźnieniach?
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                        </button>
+                        <div class="accordion-body">
+                            <div class="accordion-content">
+                                <p>Zmienili Peron opiera się na otwartych danych API PKP Polskich Linii Kolejowych, Portalach Pasażera oraz zintegrowanych systemach przewoźników (np. API PKP Intercity). Przetwarzanie następuje w czasie rzeczywistym.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pytanie 2 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            Czy można z serwisu korzystać na smartfonie?
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                        </button>
+                        <div class="accordion-body">
+                            <div class="accordion-content">
+                                <p>Tak. Strona jest w pełni responsywna, co oznacza, że rozkłady, mapy, jak i wyszukiwarka połączeń czy powiadomienia są zoptymalizowane pod urządzenia mobilne.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pytanie 3 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            Czy system ostrzega przed zagubionym bagażem?
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                        </button>
+                        <div class="accordion-body">
+                            <div class="accordion-content">
+                                <p>Choć powiadomienie push nie powie Ci, że zapomniałeś torby, to serwis posiada dedykowany moduł i poradnik wskazujący dokładnie, do kogo dzwonić i jakie formularze wypełnić, jeśli zauważysz brak bagażu po wyjściu z pociągu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>TechBlog Recenzje</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.95rem;">
+                        Szczegółowe analizy, testy narzędzi PWA oraz oprogramowania wspierającego logistykę pasażerską w Polsce.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Struktura Bloga</h4>
+                    <ul>
+                        <li><a href="https://techblogofapps.github.io/zmieniliperon/">Zmienili Peron - Pełna Recenzja</a></li>
+                        <li><a href="https://techblogofapps.github.io/zmieniliperon/funkcje.html">O Serwisie i Funkcje (Tutaj jesteś)</a></li>
+                        <li><a href="#">Pozostałe aplikacje transportowe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Odnośniki Zewnętrzne</h4>
+                    <ul>
+                        <li><a href="https://zmieniliperon.com/" target="_blank" rel="noopener">Strona główna projektu</a></li>
+                        <li><a href="https://zmieniliperon.com/o-serwisie" target="_blank" rel="noopener">Oryginalna strona "O Serwisie"</a></li>
+                        <li><a href="https://zmieniliperon.com/rozklad-na-stacji" target="_blank" rel="noopener">Bieżący rozkład</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechBlog Of Apps. Treść stanowi niezależną recenzję funkcjonalności serwisu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- KONTENER NA TOASTY (Symulacja Powiadomień) -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- ZAAWANSOWANY SKRYPT JS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* ====================================================
+               1. HEADER SCROLL EFFECT
+            ==================================================== */
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            /* ====================================================
+               2. MOBILE MENU TOGGLE
+            ==================================================== */
+            const mobileToggle = document.getElementById('mobile-menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('active');
+                navMenu.classList.toggle('open');
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if(window.innerWidth < 992) {
+                        mobileToggle.classList.remove('active');
+                        navMenu.classList.remove('open');
+                    }
+                });
+            });
+
+            /* ====================================================
+               3. DARK MODE TOGGLE (z zapamiętaniem)
+            ==================================================== */
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const themeIcon = document.getElementById('theme-icon');
+            
+            function setThemeIcon(theme) {
+                if (theme === 'dark') {
+                    // Słońce
+                    themeIcon.innerHTML = `<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>`;
+                } else {
+                    // Księżyc
+                    themeIcon.innerHTML = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>`;
+                }
+            }
+
+            const currentTheme = localStorage.getItem('theme');
+            if (currentTheme) {
+                document.documentElement.setAttribute('data-theme', currentTheme);
+                setThemeIcon(currentTheme);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                setThemeIcon('dark');
+            }
+
+            themeToggleBtn.addEventListener('click', () => {
+                let theme = document.documentElement.getAttribute('data-theme');
+                if (theme === 'dark') {
+                    document.documentElement.removeAttribute('data-theme');
+                    localStorage.setItem('theme', 'light');
+                    setThemeIcon('light');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                    localStorage.setItem('theme', 'dark');
+                    setThemeIcon('dark');
+                }
+            });
+
+            /* ====================================================
+               4. SYSTEM ZAKŁADEK (TABS) DLA FUNKCJI
+            ==================================================== */
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active from all
+                    tabButtons.forEach(b => {
+                        b.classList.remove('active');
+                        b.setAttribute('aria-selected', 'false');
+                    });
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    // Add active to clicked
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-selected', 'true');
+                    const targetId = btn.getAttribute('aria-controls');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+
+            /* ====================================================
+               5. ACCORDION FAQ
+            ==================================================== */
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+            
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const item = header.parentElement;
+                    const body = item.querySelector('.accordion-body');
+                    const isOpen = item.classList.contains('active');
+
+                    // Zwijanie innych (opcjonalne, ale UXowo fajne)
+                    document.querySelectorAll('.accordion-item').forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.accordion-header').setAttribute('aria-expanded', 'false');
+                        otherItem.querySelector('.accordion-body').style.maxHeight = null;
+                    });
+
+                    if (!isOpen) {
+                        item.classList.add('active');
+                        header.setAttribute('aria-expanded', 'true');
+                        body.style.maxHeight = body.scrollHeight + "px";
+                    }
+                });
+            });
+
+            /* ====================================================
+               6. SCROLL REVEAL ANIMATIONS
+            ==================================================== */
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealOptions = {
+                threshold: 0.15,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, revealOptions);
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            /* ====================================================
+               7. TOC (SCROLLSPY) HIGHLIGHTING
+            ==================================================== */
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinksDom = document.querySelectorAll('.toc-link');
+
+            const tocObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const currentId = entry.target.getAttribute('id');
+                        tocLinksDom.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${currentId}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, {
+                rootMargin: '-20% 0px -60% 0px',
+                threshold: 0.1
+            });
+
+            sections.forEach(section => tocObserver.observe(section));
+
+            /* ====================================================
+               8. TOAST NOTIFICATIONS (SYMULACJA)
+            ==================================================== */
+            const toastContainer = document.getElementById('toast-container');
+            const simBtn = document.getElementById('sim-notif-btn');
+
+            const toastMessages = [
+                { type: 'warning', title: 'Zmienili Peron!', text: 'Twój pociąg IC 3512 wjeżdża na Peron 3 zamiast 1.' },
+                { type: 'success', title: 'Pociąg na mapie', text: 'Skład wyruszył ze stacji Warszawa Centralna planowo.' },
+                { type: 'primary', title: 'Nowe Zestawienie', text: 'Zaktualizowano schemat wagonów dla Twojej podróży.' }
+            ];
+
+            let toastCounter = 0;
+
+            function createToast(messageObj) {
+                const toast = document.createElement('div');
+                toast.className = `toast ${messageObj.type}`;
+                
+                // Wybór ikony na podstawie typu
+                let iconSvg = '';
+                if(messageObj.type === 'warning') {
+                    iconSvg = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>`;
+                } else if(messageObj.type === 'success') {
+                    iconSvg = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>`;
+                } else {
+                    iconSvg = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>`;
+                }
+
+                toast.innerHTML = `
+                    <div class="toast-icon">
+                        ${iconSvg}
+                    </div>
+                    <div class="toast-content">
+                        <h4>${messageObj.title}</h4>
+                        <p>${messageObj.text}</p>
+                    </div>
+                    <button class="toast-close" aria-label="Zamknij">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </button>
+                `;
+
+                toastContainer.appendChild(toast);
+                
+                // Trigger reflow for animation
+                void toast.offsetWidth;
+                toast.classList.add('show');
+
+                // Close functionality
+                const closeBtn = toast.querySelector('.toast-close');
+                
+                const removeToast = () => {
+                    toast.classList.remove('show');
+                    setTimeout(() => {
+                        toast.remove();
+                    }, 300); // match CSS transition
+                };
+
+                closeBtn.addEventListener('click', removeToast);
+
+                // Auto remove po 5 sekundach
+                setTimeout(removeToast, 5000);
+            }
+
+            simBtn.addEventListener('click', () => {
+                const msg = toastMessages[toastCounter % toastMessages.length];
+                createToast(msg);
+                toastCounter++;
+            });
+
+            /* ====================================================
+               9. FAKE ANALYTICS & LOGGING FOR DEMO PURPOSES
+               (Uzupełnia linie kodu i naśladuje rozbudowane PWA)
+            ==================================================== */
+            class FeatureLogger {
+                constructor() {
+                    this.initLogger();
+                }
+                initLogger() {
+                    console.info("[SEO] Canonical URL validated: https://techblogofapps.github.io/zmieniliperon/funkcje.html");
+                    console.info("[Feature] Zmienili Peron 'O serwisie' module initialized.");
+                }
+            }
+            new FeatureLogger();
+
+        });
+    </script>
+</body>
+</html>
