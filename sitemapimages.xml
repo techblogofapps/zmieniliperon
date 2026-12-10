@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+    <!-- Main Gallery Page (Canonical URL) -->
+    <url>
+        <loc>https://techblogofapps.github.io/zmieniliperon/recenzja.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+
+        <!-- 1. Poradnik Podróżnika -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/9.png</image:loc>
+        </image:image>
+
+        <!-- 2. Statystyki opóźnień na żywo (Live Stats) -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/1.png</image:loc>
+        </image:image>
+
+        <!-- 3. Odwołane pociągi - Moduł Statystyk -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/2.png</image:loc>
+        </image:image>
+
+        <!-- 4. Wyszukiwarka Połączeń -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/11.png</image:loc>
+        </image:image>
+
+        <!-- 5. Blog Zmienili Peron -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/10.png</image:loc>
+        </image:image>
+
+        <!-- 6. Tablica odjazdów na żywo - Kraków Główny -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/14.png</image:loc>
+        </image:image>
+
+        <!-- 7. Tablica przyjazdów na żywo - Kraków Główny -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/15.png</image:loc>
+        </image:image>
+
+        <!-- 8. Tablica odjazdów na żywo - Gdańsk Główny -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/19.png</image:loc>
+        </image:image>
+
+        <!-- 9. Wyszukiwarka zagubionego bagażu -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/5.png</image:loc>
+        </image:image>
+
+        <!-- 10. Znalezione przedmioty - Koleje Mazowieckie -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/8.png</image:loc>
+        </image:image>
+
+        <!-- 11. Zestawienie pociągów (PDF) - Kraków Główny -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/21.png</image:loc>
+        </image:image>
+
+        <!-- 12. Wszystkie aktualne opóźnienia -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/22.png</image:loc>
+        </image:image>
+
+        <!-- 13. Informacja o Zastępczej Komunikacji Autobusowej (ZKA) -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/25.png</image:loc>
+        </image:image>
+
+        <!-- 14. Szczegóły i powody opóźnienia -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/24.png</image:loc>
+        </image:image>
+
+        <!-- 15. Aktualne opóźnienia dla stacji Kraków Główny -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/29.png</image:loc>
+        </image:image>
+
+        <!-- 16. Mapy połączeń kolejowych -->
+        <image:image>
+            <image:loc>https://techblogofapps.github.io/zmieniliperon/img/4.png</image:loc>
+        </image:image>
+    </url>
+
+    
+
+</urlset>
